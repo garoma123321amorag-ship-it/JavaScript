@@ -1,86 +1,86 @@
-const celsius = 20;
+// const celsius = 20;
 
-let fahrenheit = celsius * 9 / 5 + 32;
+// let fahrenheit = celsius * 9 / 5 + 32;
 
-console.log(fahrenheit);
-
-
-const daysInMonth = 30;
-
-const hoursInMonth = daysInMonth * 24;
-
-const minutesInMonth = hoursInMonth * 60;
-
-console.log(daysInMonth, hoursInMonth, minutesInMonth);
+// console.log(fahrenheit);
 
 
+// const daysInMonth = 30;
 
+// const hoursInMonth = daysInMonth * 24;
 
-let health = 100;
+// const minutesInMonth = hoursInMonth * 60;
 
-let energy = 100;
-
-health -= 50;
-
-energy -= 50;
-
-console.log(health, energy);
+// console.log(daysInMonth, hoursInMonth, minutesInMonth);
 
 
 
 
-const totalPrice = 1200;
+// let health = 100;
 
-const discount = 0.9;
+// let energy = 100;
 
-const discountedPrice = totalPrice * discount;
+// health -= 50;
 
-console.log(discountedPrice);
+// energy -= 50;
 
-
-
-const floatNumber = 12.78;
-
-let roundedDown = Math.floor(floatNumber)
-
-console.log(roundedDown);
-
-
-
-const floatString = "45.67";
-
-const parsedFloat = parseFloat(floatString);
-
-console.log(parsedFloat);
-
-
-
-const intString = "123";
-
-const parsedInt = parseInt(intString);
-
-console.log(parsedInt);
+// console.log(health, energy);
 
 
 
 
-const number = 100;
+// const totalPrice = 1200;
 
-const sqrtNumber = Math.sqrt(number)
+// const discount = 0.9;
 
-console.log(sqrtNumber);
+// const discountedPrice = totalPrice * discount;
+
+// console.log(discountedPrice);
+
+
+
+// const floatNumber = 12.78;
+
+// let roundedDown = Math.floor(floatNumber);
+
+// console.log(roundedDown);
+
+
+
+// const floatString = "45.67";
+
+// const parsedFloat = parseFloat(floatString);
+
+// console.log(parsedFloat);
+
+
+
+// const intString = "123";
+
+// const parsedInt = parseInt(intString);
+
+// console.log(parsedInt);
 
 
 
 
-const integer = 42;
+// const number = 100;
 
-const stringNumber = "256";
+// const sqrtNumber = Math.sqrt(number);
 
-const convertedInt = parseInt(stringNumber);
+// console.log(sqrtNumber);
 
-console.log(convertedInt);
 
-const convertedString = integer.toString();
 
-console.log(convertedString);
+
+// const integer = 42;
+
+// const stringNumber = "256";
+
+// const convertedInt = parseInt(stringNumber);
+
+// console.log(convertedInt);
+
+// const convertedString = integer.toString();
+
+// console.log(convertedString);
